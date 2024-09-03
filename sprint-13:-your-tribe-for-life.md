@@ -14,7 +14,7 @@ formuleer 2-3 leervragen als uitgangspunt voor deze sprint.
 * hoe kan ik mijn sterke en zwakke punten gebruiken om anderen te helpen?
 
 
-## 03.09.2024 
+# 03.09.2024 
 directus & sveltekit
 
 svelte 
