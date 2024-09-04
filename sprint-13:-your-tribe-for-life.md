@@ -4,7 +4,7 @@ formuleer 2-3 leervragen als uitgangspunt voor deze sprint.
 
 * hoe kan ik routing implementeren in mijn squadpage via frameworks?
 * hoe maak ik gebruik van Sveltekit?
-* hoe zet ik een project op met een framework op?
+* hoe zet ik een project met een framework op?
 * hoe kan ik op een efficiënte manier aan verschillende projecten tegelijkertijd werken (management)?
 * hoe haal ik data op uit een headless CMS door middel van frameworks?
 
@@ -18,10 +18,28 @@ formuleer 2-3 leervragen als uitgangspunt voor deze sprint.
 directus & sveltekit
 
 svelte 
+
 * sveltekit: een tool, een full-stack framework voor het bouwen van webapplicaties gebaseerd op svelte.
 
 
-
-### bronnen
+### sources
 https://www.youtube.com/watch?v=V-RyeZu_Z20
+
+# 04.09.2024 talk/workshop: svelte, sveltekit & directus
+
+
+**hoe maak ik gebruik van sveltekit?**
+open je terminal en voer de volgende commands uit:
+
+* `npm create svelte@latest my-app` selecteer skeleton project + typescript: no
+* `cd my-app`
+* `npm install`
+* `npm run dev` het starten van je ontwikkelomgeving
+* open `http://localhost:5173` in je browser
+
+* `h + enter` voor hulp en shortcuts
+
+### sources
+https://docs.directus.io/blog/getting-started-directus-sveltekit.html
+
 
