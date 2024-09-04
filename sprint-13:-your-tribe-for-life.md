@@ -7,7 +7,6 @@ formuleer 2-3 leervragen als uitgangspunt voor deze sprint.
 * hoe zet ik een project met een framework op?
 * hoe kan ik op een efficiënte manier aan verschillende projecten tegelijkertijd werken (management)?
 * hoe haal ik data op uit een headless CMS door middel van frameworks?
-
 * wat doet Svelte?
 * hoe plan ik mijn tijd in?
 * hoe kan ik mijn bewijslast op de juiste manier opleveren?
@@ -37,7 +36,6 @@ open je terminal en voer de volgende commands uit:
 * `npm install`
 * `npm run dev` het starten van je ontwikkelomgeving
 * open `http://localhost:5173` in je browser
-
 * `h + enter` voor hulp en shortcuts
 
 ### sources
