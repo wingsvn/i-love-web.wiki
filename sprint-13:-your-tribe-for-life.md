@@ -29,6 +29,7 @@ https://www.youtube.com/watch?v=V-RyeZu_Z20
 
 
 **hoe maak ik gebruik van sveltekit?**
+
 open je terminal en voer de volgende commands uit:
 
 * `npm create svelte@latest my-app` selecteer skeleton project + typescript: no
