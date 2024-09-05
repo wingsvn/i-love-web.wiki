@@ -22,7 +22,7 @@ svelte
 
 
 ### sources
-https://www.youtube.com/watch?v=V-RyeZu_Z20
+[youtube tutorial: svelte x directs](https://www.youtube.com/watch?v=V-RyeZu_Z20)
 
 # 04.09.2024 talk/workshop: svelte, sveltekit & directus
 
@@ -40,6 +40,7 @@ open je terminal en voer de volgende commands uit:
 
 ### sources
 [directus x svelte](https://docs.directus.io/blog/getting-started-directus-sveltekit.html)
+
 [github create a svelte project](https://github.com/ju5tu5/squadpage-sveltekit)
 
 
