@@ -29,7 +29,7 @@ svelte
 
 **hoe maak ik gebruik van sveltekit?**
 
-open je terminal en voer de volgende commands uit:
+open de terminal in je editor en voer de volgende commands uit:
 
 * `npm create svelte@latest my-app` selecteer skeleton project + typescript: no
 * `cd my-app`
