@@ -39,6 +39,7 @@ open je terminal en voer de volgende commands uit:
 * `h + enter` voor hulp en shortcuts
 
 ### sources
-https://docs.directus.io/blog/getting-started-directus-sveltekit.html
+[directus x svelte](https://docs.directus.io/blog/getting-started-directus-sveltekit.html)
+[github create a svelte project](https://github.com/ju5tu5/squadpage-sveltekit)
 
 
