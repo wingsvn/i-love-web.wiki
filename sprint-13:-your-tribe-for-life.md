@@ -1,6 +1,6 @@
 # 02.09.2024 leervragen
 
-formuleer 2-3 leervragen als uitgangspunt voor deze sprint.
+**formuleer 2-3 leervragen als uitgangspunt voor deze sprint.**
 
 * hoe kan ik routing implementeren in mijn squadpage via frameworks?
 * hoe maak ik gebruik van Sveltekit?
