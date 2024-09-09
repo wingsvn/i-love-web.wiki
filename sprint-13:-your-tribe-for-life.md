@@ -58,7 +58,7 @@ open de terminal in je editor en voer de volgende commands uit:
 * **cmd+g** - het groeperen van objecten/items
 * **cmd+]** - het naar voor plaatsen van een object/item
 * **alt** - het aanpassen van de lengte of breedte van een object
-* **cmd+shift+g - het uit elkaar halen van objecten binnen een groep 
+* **cmd+shift+g** - het uit elkaar halen van objecten binnen een groep 
 * **alt=shift** - het gelijkmatig aanpassen van alle zijden van een object/item
 
 
