@@ -62,3 +62,5 @@ open de terminal in je editor en voer de volgende commands uit:
 * **alt=shift** - het gelijkmatig aanpassen van alle zijden van een object/item
 
 
+# hoe kan ik mijn tijd beter inplannen / projecten managen?
+
