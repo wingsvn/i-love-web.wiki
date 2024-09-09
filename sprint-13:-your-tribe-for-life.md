@@ -13,6 +13,12 @@
 * hoe kan ik mijn sterke en zwakke punten gebruiken om anderen te helpen?
 
 
+zone of proximal development
+* things you can do on your own
+* things you can do with a bit of help
+* things you can't yet do, no matter how much help you get
+
+
 # 03.09.2024 
 directus & sveltekit
 
@@ -42,5 +48,17 @@ open de terminal in je editor en voer de volgende commands uit:
 [directus x svelte](https://docs.directus.io/blog/getting-started-directus-sveltekit.html)
 
 [github create a svelte project](https://github.com/ju5tu5/squadpage-sveltekit)
+
+
+
+# 09.09.2024 figma
+
+* shortcut **r** - het maken van een vierkant
+* shortcut **o** - het maken van een cirkel
+* **cmd+g** - het groeperen van objecten/items
+* **cmd+]** - het naar voor plaatsen van een object/item
+* **alt** - het aanpassen van de lengte of breedte van een object
+* **cmd+shift+g - het uit elkaar halen van objecten binnen een groep 
+* **alt=shift** - het gelijkmatig aanpassen van alle zijden van een object/item
 
 
