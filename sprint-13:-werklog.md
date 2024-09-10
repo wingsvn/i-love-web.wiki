@@ -22,7 +22,14 @@ Vandaag ben ik bezig geweest met het ophalen van gegevens uit Directus voor mijn
 Ik heb vandaag issues ingeschoten op de code van de visite kaartjes van de 1e jaars. Samen met mijn team hebben we een final concept uitgekozen voor onze squadpage. Hier hebben we feedback op gevraagd bij medestudenten, met name op het design, omdat we nog geen code hiervoor hadden. Daarna heb ik met mijn team nog nieuwe afspraken gemaakt voor aankomende maandag: hifi vinyl squadpage uitschetsen.
 
 # 09.09.2024 schetsen, figma workshop, squadpage in figma
-Ik heb een uitgebreidere schets gemaakt voor de vinyl squadpage en ook nog wat ideeën uitgescheten qua animaties of effecten. Tijdens de les hebben we een Figma workshop gekregen van Cyd. Na de workshop hebben mijn team en ik onze ideeën/schetsen bij elkaar gebracht in Figma. Vervolgens hebben we een aantal van de ontwerpen bij elkaar gebracht tot 1 eind ontwerp. Hier hebben we in Figma een final design van gemaakt.
+Ik heb een uitgebreidere schets gemaakt voor de vinyl squadpage en ook nog wat ideeën geschets qua animaties of effecten. 
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/15d6ab84-1e80-4f95-b65c-d72255d79489">
+
+Tijdens de les hebben we een Figma workshop gekregen van Cyd. Na de workshop hebben mijn team en ik onze ideeën/schetsen bij elkaar gebracht in Figma. Vervolgens hebben we een aantal van de ontwerpen samen gevoegd tot 1 eind ontwerp. Hier hebben we in Figma een final design van gemaakt.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/136f498e-01f5-4b66-bc0f-93f539a4be54">
+
 
 
 
