@@ -1,3 +1,5 @@
+_this is a learning journal_
+
 # 02.09.2024 leervragen
 
 **formuleer 2-3 leervragen als uitgangspunt voor deze sprint.**
