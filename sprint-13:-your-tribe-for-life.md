@@ -53,7 +53,7 @@ open de terminal in je editor en voer de volgende commands uit:
 
 
 
-# 09.09.2024 figma
+# 09.09.2024 figma workshop: kill your darlings
 
 * shortcut **r** - het maken van een vierkant
 * shortcut **o** - het maken van een cirkel
@@ -65,4 +65,52 @@ open de terminal in je editor en voer de volgende commands uit:
 
 
 # hoe kan ik mijn tijd beter inplannen / projecten managen?
+
+
+# 11.09.2024 workshop creative coding
+
+## progressive enhancement in svelte
+* **progressive enhancement**: a strategy in webs design that pouts emphasis on web content first, allowing everyone to acces the base content and functionality of a web page, whilst users with additional browser features or faster internet acces receive the enhance version instead.
+
+* **creative coding === progressive enhancement === content first**: basis laag + animaties en effecten er boven op
+
+
+**progressive enhancement: content first** (stappenplan: sveltekit opzetten)
+1. maak een tijdelijke kopie van de folder van de squadpage repo
+2. installeer een clean install van Sveltekit voor de squadpage
+3. voeg in `/routes/+page.js` deze regel code toe `export let car = false`
+4. neem in `/lib/fetch-node.js` de code over uit hetzelfde bestand van je laatste node.js project uit sprint 12
+5. importeer deze functie in `routes/+page.server.js`
+6. check aan de hand van het voorbeeld of je alles goed hebt gedaan hebt
+7. copy/paste jullie toegevoegde svelte code terug in `/route/+page.svelte`
+
+
+## creative coding with css
+
+**enhancement example with css** 
+1. scroll-snapping (non-breaking enhancement)
+2. scroll animation-timeline (breaking enhancement - gebruik daarom @support (feature detection), dit maakt het een progressive enhancement)
+
+
+**svelte extensions/pluggins**
+* svelte for VS code
+* svelte intellisense
+* svelte 3 snippets
+
+
+**creative coding with js**
+
+* special svelte element: `<svelte:window on:mousemove={followPointer}/>`
+
+* `export let csr = true` client-side rendering van javascript aanzetten
+* `export let csr = false` er mag geen client-side rendering van javascript gebruikt worden
+
+* 'onMount': functie van Sveltekit, die wordt meegestuurd naar client, bij laden wordt  `onMount` text weergegeven....
+* animeren met custom properties
+* pas als een svelte component in de document gerenderd is, kan je de DOM manipuleren. Hiervoor gebruik je de `onMOunt` callback function. dit kan handig zijn als je bijvoorbeeld met client-side javascript ...
+* svelte heeft ingebouwde _animation_, _transition_, _tween_ en _motion modules_. Hiermee kan je makkelijk op css transitions en animation gebaseerde animaties aan elementen in een svelte component toevoegen.
+* zoek op: **svelte transitions** in docs 
+
+
+
 
