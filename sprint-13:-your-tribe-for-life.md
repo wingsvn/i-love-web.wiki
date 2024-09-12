@@ -34,6 +34,30 @@ svelte
 
 # 04.09.2024 talk/workshop: svelte, sveltekit & directus
 
+**nodejs**
+* een javascript runtime`
+* routes, fetch, API, data rendering
+
+**sveltekit**
+* a library geschreven in svelte
+* een web framework van svelte
+* heel snel webpagina's genereren
+* server-side + client=side rendering
+* progressive enhancement: form, enhanced=true
+* treeshaking: geen dubbele code
+* html, css en javascript worden in één bestand gedaan voor eindgebruikers
+* folder based routing: geen route meer schrijven
+* GET en POST worden onder water afgehandeld
+* server-side rendering only mode --> `export let csr=false` = client-side rendering stoppen
+* laadt alleen wat nodig is
+
+**svelte**
+* een compiler
+* reactive state: kan automatisch veranderingen meenemen
+* kan html, css en javascript combineren
+* draait o.a. op pinautomaten
+* frameworks, zoals svelte, worden gebruikt voor een betere developer experience
+
 
 **hoe maak ik gebruik van sveltekit?**
 
