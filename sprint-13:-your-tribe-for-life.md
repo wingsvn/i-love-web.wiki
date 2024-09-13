@@ -136,5 +136,23 @@ open de terminal in je editor en voer de volgende commands uit:
 * zoek op: **svelte transitions** in docs 
 
 
+# 13.09.2024 we love web met Vasilis van Gemert
+
+https://vasilis.nl/
+
+docent, kunstenaar, 
+
+
+nieuwe css tricks  en features die uit zijn gebracht gelijk uitproberen en er verschillende site mee maken
+
+
+
+
+
+
+
+
+
+
 
 
