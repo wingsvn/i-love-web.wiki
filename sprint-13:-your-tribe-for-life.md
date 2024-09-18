@@ -136,6 +136,60 @@ open de terminal in je editor en voer de volgende commands uit:
 * zoek op: **svelte transitions** in docs 
 
 
+# 16.09.2024 workshop prioriteren: van epic, langs (user)stories, naar taken
+
+epic: een handige manier om werk te organiseren en een hiërarchie te creëren door grote projecten en opdrachten op te splitsen in kleinere stukken, waar je tijdens een sprint aan kan werken.
+* eg. de website van ... optimaliseren voor zoekmachines
+* eg. een nieuwe e-commerce website lanceren
+* de website van ... verbeteren
+
+stories maken van epics
+eg. een nieuwe e-commerce website lanceren
+* een winkelmandje toevoegen
+* betalingsmogelijkheden toevoegen
+* een klantenservice portaal toevoegen
+
+eg. een bestaande website verbeteren voor ...
+* de website sneller maken --> testen
+* de website gebruiksvriendelijker maken --> testen
+* een website toegankelijker maken --> testen
+
+userstories maken van stories
+eg. een winkelmandje toevoegen
+* als bezoeker wil ik producten in mijn winkelmandje kunnen doen om overzicht te houden van wat ik aanschaf.
+* als bezoeker wil ik producten kunnen verwijderen uit mijn winkelmandje als ik iets gevonden heb wat beter past bij wat ik nodig heb.
+* als bezoeker wil ik overzicht houden op het uit te geven bedrag om het gevoel te hebben in controle te zijn.
+
+stories vs user stories
+met user stories kun je echt taken maken en heb je meer grip in wat je moet doen.
+
+taken
+eg. een winkelmandje toevoegen
+* database voor winkelmandje
+* overzicht winkelmandje tonen in html
+* producten verwijderen uit database
+* producten uit het overzicht verwijderen
+* interface ontwerpen voor bedieningspaneel voor verwijderen van producten
+* interface voor pop-up 'verder shoppen of doorgaan naar betaling'
+* icon/knop voor winkelmandje ontwerpen
+
+
+planning poker
+
+
+MoSCoW
+* must haves: dit moet af op de deadline.. las het niet af is dan is het project gefaald
+* should haves: dit zou eigenlijk best wel af moeten, het project is een beetje jammer al het niet af is.
+* could haves: dit kan, mits we tijd over hebben
+* want to have but will not have this time around: dit zijn goede ideeën en nuttig om te noteren, maar we komen er nu niet aan toe (misschien volgende sprint?)
+
+
+
+# 18.09.2024 wrap-up: hoe lever je een project op?
+
+* refactored code: gestructureerde code (conventies), semantiek, geen commented code, geen console.log(), goede tabs, etc..
+* readMe.md: kenmerken, live link, screenshots, instructies (uitleg over het gebruik), installatiehandleiding, CMS uitleg, huisstijl, bijdragen (hints voor volgende dev teams), gebruikte bronnen, badges met gebruikte technologie
+* live zetten: GitHub pages, Vercel, Netlify, onrender
 
 
 
