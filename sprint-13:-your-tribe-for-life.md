@@ -21,17 +21,6 @@ zone of proximal development
 * things you can't yet do, no matter how much help you get
 
 
-# 03.09.2024 
-directus & sveltekit
-
-svelte 
-
-* sveltekit: een tool, een full-stack framework voor het bouwen van webapplicaties gebaseerd op svelte.
-
-
-### sources
-[youtube tutorial: svelte x directs](https://www.youtube.com/watch?v=V-RyeZu_Z20)
-
 # 04.09.2024 talk/workshop: svelte, sveltekit & directus
 
 **nodejs**
@@ -76,7 +65,6 @@ open de terminal in je editor en voer de volgende commands uit:
 [github create a svelte project](https://github.com/ju5tu5/squadpage-sveltekit)
 
 
-
 # 09.09.2024 figma workshop: kill your darlings
 
 * shortcut **r** - het maken van een vierkant
@@ -86,9 +74,6 @@ open de terminal in je editor en voer de volgende commands uit:
 * **alt** - het aanpassen van de lengte of breedte van een object
 * **cmd+shift+g** - het uit elkaar halen van objecten binnen een groep 
 * **alt=shift** - het gelijkmatig aanpassen van alle zijden van een object/item
-
-
-# hoe kan ik mijn tijd beter inplannen / projecten managen?
 
 
 # 11.09.2024 workshop creative coding
@@ -175,7 +160,7 @@ eg. een winkelmandje toevoegen
 
 
 planning poker
-
+* een consensus-gebaseerde techniek voor het schatten van de moeilijkheidsgraad van een taak
 
 MoSCoW
 * must haves: dit moet af op de deadline.. las het niet af is dan is het project gefaald
